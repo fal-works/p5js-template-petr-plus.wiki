@@ -10,7 +10,6 @@
 ## [Template PETR](https://github.com/fal-works/p5js-template-petr) との違い
 
 - [p5.js インスタンスモード](https://github.com/processing/p5.js/wiki/Global-and-instance-mode) で動作します。
-    - そのため、p5.js 固有の ESLint コンフィグは不要になります。
 - [terser](https://terser.org/) を使って、出力後のコードを圧縮（minify）します。
 - `index.html` のなかで、
     - `<script>` タグに `defer` 属性を追加しています。
